@@ -1,0 +1,23 @@
+MACHINE LEARNING
+Required skills: Python, machine learning, scikit-learn, pandas, numpy, statistics, SQL
+
+DEEP LEARNING
+Required skills: Python, deep learning, neural networks, cnn, tensorflow, pytorch, computer vision
+
+WEB DEVELOPMENT
+Required skills: HTML, CSS, JavaScript, React, Node.js, MongoDB, Git
+
+NETWORKING
+Required skills: networking, ccna, routing, switching, tcp/ip, subnetting, firewall
+
+CYBERSECURITY
+Required skills: cybersecurity, network security, penetration testing, ethical hacking, linux
+
+APP DEVELOPMENT
+Required skills: flutter, dart, android, kotlin, git, rest api
+
+COMPUTER SCIENCE
+Required skills: C++, Java, Python, data structures, algorithms, object oriented programming, operating systems, SQL, Git
+
+INFORMATION TECHNOLOGY (IT)
+Required skills: technical support, troubleshooting, networking, linux, windows server, database management, cloud computing, network security
