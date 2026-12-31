@@ -1,6 +1,8 @@
 # Intelligent Resume Parser & Job Matcher
 
-**An NLP-based resume screening system that finds the right candidate faster.** It reads hundreds of PDF resumes, compares their skills with your job description, handles spelling mistakes, and ranks the best candidates with a clear reason for every score.
+**An NLP-based resume screening system that finds the right candidate faster.**  
+It reads hundreds of PDF resumes, compares skills with your job description and handles spelling mistakes.  
+It also checks each candidate's experience and ranks the best ones with a clear reason for every score.
 
 
 ## Table of Contents
@@ -65,13 +67,13 @@ Ranking and Top 5
 Stop-word removal and lemmatization are demonstrated in the notebook.
 
 ## Technologies
-Python
-spaCy
-pdfplumber
-pandas
-Streamlit
-FastAPI
-Jupyter Notebook
+- Python
+- spaCy
+- pdfplumber
+- pandas
+- Streamlit
+- FastAPI
+- Jupyter Notebook
 
 ## Project Structure
 ```
