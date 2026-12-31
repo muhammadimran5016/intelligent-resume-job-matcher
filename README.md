@@ -65,7 +65,13 @@ Ranking and Top 5
 Stop-word removal and lemmatization are demonstrated in the notebook.
 
 ## Technologies
-Python, spaCy, pdfplumber, pandas, Streamlit, FastAPI, Jupyter Notebook
+Python
+spaCy
+pdfplumber
+pandas
+Streamlit
+FastAPI
+Jupyter Notebook
 
 ## Project Structure
 ```
